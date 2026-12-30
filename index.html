@@ -57,33 +57,33 @@ button.sai{margin:clamp(30px,3.6vw,58px) calc(var(--m)*-1) 0 0;width:calc(100% +
 </style>
 <main>
 <section id="almox"><h2>Almox</h2>
-  <p class="big">Fiz o Almox para parar de usar só papel e planilhas que não tinham fim. Eu queria um sistema que acabasse com a pilha de papéis que não parava de crescer na minha mesa.</p>
-  <p class="mais">Ele lê a planilha de saldo do SAP e controla quem pediu, o que saiu, para qual ordem de serviço e quando vai faltar. A requisição baixa o saldo e já gera a folha preenchida em Word. Se tiver EPI, passa antes pela segurança do trabalho. Depois, um script VBS leva os lançamentos de volta para o SAP.</p>
+  <p class="big">Ajuda a controlar o almoxarifado em um só lugar: quem pediu, o que saiu, para qual ordem de serviço e quando o material vai faltar.</p>
+  <p class="mais">A requisição baixa o saldo na hora e já sai com a folha preenchida em Word. O EPI passa pela aprovação da segurança do trabalho. No final, um script VBS lança tudo no SAP, sem redigitar.</p>
   <div class="ac"><button data-abrir="almox">Abrir o Almox</button></div>
   <button class="im sai" data-abrir="almox" aria-label="Abrir o Almox"><img src="img/almox.jpg" width="1520" height="950" alt="Painel do Almox"></button>
   <div class="dois"><figure><img src="img/almox-abc.jpg" width="1280" height="860" loading="lazy" alt="Tela da curva ABC"><figcaption>Curva ABC: poucos materiais levam quase todo o dinheiro.</figcaption></figure><figure><img src="img/almox-sap.jpg" width="1280" height="860" loading="lazy" alt="Tela de lançamento no SAP"><figcaption>Planilha e script para lançar no SAP.</figcaption></figure></div>
 </section>
 <section id="dds"><div class="tx"><h2>DDS online</h2>
-  <p class="big">Quando havia um DDS, os caminhoneiros não conseguiam assinar a folha de presença. Criei este site para resolver isso.</p>
-  <p class="mais">DDS é o Diálogo Diário de Segurança. O facilitador escreve o assunto e manda um link no grupo. Cada um assina com o dedo no próprio celular, e o formulário em PDF sai pronto com as assinaturas.</p>
+  <p class="big">Ajuda a recolher as assinaturas do Diálogo Diário de Segurança de qualquer lugar, direto pelo celular.</p>
+  <p class="mais">O facilitador escreve o assunto e manda um link no grupo. Cada pessoa assina com o dedo, e o formulário em PDF sai pronto com todas as assinaturas. Também mostra quem ainda falta assinar.</p>
   <div class="ac"><button data-abrir="dds">Abrir como facilitador</button></div></div>
-  <div><p class="leg">Esta é a tela do motorista. Pode assinar.</p><iframe src="demos/dds/assinar.html" loading="lazy" title="Tela de assinatura do DDS, demonstração"></iframe></div>
+  <div><p class="leg">Esta é a tela do motorista. Pode assinar.</p><iframe src="demos/dds/assinar.html?v=5" loading="lazy" title="Tela de assinatura do DDS, demonstração"></iframe></div>
 </section>
 <section id="stockcheck"><h2>StockCheck</h2>
-  <p class="big">O sistema diz que tem 414 na prateleira. Você conta e acha 400.</p>
-  <p class="mais">O StockCheck registra a diferença e deixa pendente até alguém corrigir no SAP. Na próxima importação da planilha MB52, o que foi corrigido sai da lista sozinho. Procure por “rolamento” e faça a sua contagem.</p>
+  <p class="big">Ajuda a comparar o estoque físico com o que está no SAP e a não perder nenhuma divergência.</p>
+  <p class="mais">A diferença fica pendente até ser corrigida no SAP. Na próxima importação da planilha MB52, o que foi corrigido sai da lista sozinho. Procure por “rolamento” e faça uma contagem de teste.</p>
   <div class="ac"><button data-abrir="stockcheck">Abrir o StockCheck</button></div>
   <button class="im sai" data-abrir="stockcheck" aria-label="Abrir o StockCheck"><img src="img/stock-2.jpg" width="1520" height="950" loading="lazy" alt="Histórico de conferências do StockCheck"></button>
 </section>
 <section id="ciberscan"><h2>CiberScan</h2>
-  <p class="big">Um programa de computador que testa 13 portas comuns de um endereço e mostra quais estão abertas.</p>
-  <p class="mais">Fiz para estudar segurança. A versão daqui é uma simulação e não acessa rede nenhuma.</p>
+  <p class="big">Ajuda a descobrir quais portas comuns de um endereço de rede estão abertas.</p>
+  <p class="mais">O programa testa 13 portas e mostra o resultado na hora. A versão daqui é uma simulação e não acessa rede nenhuma.</p>
   <div class="ac"><button data-abrir="ciberscan">Abrir o CiberScan</button><a href="https://github.com/azksos/CiberSecurity">Código no GitHub</a></div>
   <button class="im sai" data-abrir="ciberscan" aria-label="Abrir o CiberScan"><img src="img/ciberscan.jpg" width="1100" height="600" loading="lazy" alt="Janela do CiberScan"></button>
 </section>
 <section id="intercompany"><h2>SAP Intercompany</h2>
-  <p class="big">Pedido entre filiais, digitado à mão no SAP, um por um. Aqui os dados entram por um site e os scripts em Python criam o pedido.</p>
-  <p class="mais">Este não tem demonstração. <a href="https://github.com/azksos/SapAutoma-o">Ver no GitHub</a></p>
+  <p class="big">Ajuda a criar pedidos entre filiais no SAP sem digitar um por um.</p>
+  <p class="mais">Os dados entram por um site e os scripts em Python criam o pedido, com menos erro. Este não tem demonstração. <a href="https://github.com/azksos/SapAutoma-o">Ver no GitHub</a></p>
 </section>
 
 <style>
