@@ -5,34 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
 <meta name="description" content="Portfólio de Sóstenes Gomes: sistemas web e automações para almoxarifado, frota e segurança do trabalho, com Python, Excel e VBS.">
-<meta name="theme-color" content="#3d22b0">
+<meta name="theme-color" content="#1c0f52">
 <link rel="icon" href="img/logo-icone.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Archivo;src:url(font/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{color-scheme:light;--v:#3d22b0;--e:#1c0f52;--l:#d8ccff;--c:#f1ecff;--o:#ff6b2c;--m:clamp(20px,3.6vw,60px)}
+:root{color-scheme:dark;--e:#1c0f52;--t:#c9c0ea;--f:#43338a;--o:#ff6b2c;--m:clamp(20px,3.6vw,60px)}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--c);color:var(--e);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--e);color:#fff;font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
 h1,h2,p,dl,dd,figure{margin:0}img{display:block;width:100%;height:auto}
 h2{font-stretch:122%;font-weight:800;font-size:clamp(36px,4.7vw,78px);line-height:.98;letter-spacing:-.035em}
-a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px;text-decoration-color:var(--o)}a:hover{text-decoration-thickness:3px}
 button{font:700 17px/1 Archivo,Arial,sans-serif;min-height:54px;padding:0 24px;border:0;border-radius:0;cursor:pointer;background:var(--o);color:var(--e);transition:background .15s,color .15s}
-button:hover{background:var(--e);color:#fff}
+button:hover{background:#fff;color:var(--e)}
 button.im{display:block;width:100%;padding:0;background:none}
 :focus-visible{outline:3px solid var(--o);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 
 .tela{display:grid;grid-template-columns:minmax(340px,37fr) minmax(0,63fr)}
-.lado{position:sticky;top:0;height:100vh;height:100svh;overflow:auto;background:var(--v);color:#fff;padding:clamp(24px,3vw,46px);display:flex;flex-direction:column;gap:24px}
+.lado{position:sticky;top:0;height:100vh;height:100svh;overflow:auto;border-right:1px solid var(--f);padding:clamp(24px,3vw,46px);display:flex;flex-direction:column;gap:24px}
 .lado img{animation:esc 2s cubic-bezier(.6,.05,.3,1) backwards .15s}
 @keyframes esc{from{clip-path:inset(-5% 100% -5% 0)}to{clip-path:inset(-5% 0 -5% 0)}}
 .lado h1{font-weight:400;font-size:clamp(19px,1.55vw,25px);line-height:1.36}.lado h1 b{font-weight:700}
 .ix{margin:auto 0;display:grid}
-.ix a{font-stretch:122%;font-weight:700;font-size:clamp(22px,2vw,33px);line-height:1.1;letter-spacing:-.025em;text-decoration:none;padding:9px 0;color:#c9bbff;transition:color .2s,transform .25s}
+.ix a{font-stretch:122%;font-weight:700;font-size:clamp(22px,2vw,33px);line-height:1.1;letter-spacing:-.025em;text-decoration:none;padding:9px 0;color:var(--t);transition:color .2s,transform .25s}
 .ix a:hover{color:#fff}.ix a[aria-current]{color:#fff;transform:translateX(26px);position:relative}
 .ix a[aria-current]::before{content:"";position:absolute;left:-26px;top:50%;width:14px;height:14px;margin-top:-7px;background:var(--o)}
 .ct{display:flex;flex-wrap:wrap;gap:0 22px}.ct a{padding:10px 0}
 @media(max-height:660px) and (min-width:901px){.lado img{width:70%}.ix a{padding:5px 0;font-size:20px}}
-@media(max-width:900px){.tela{grid-template-columns:minmax(0,1fr)}.lado{position:static;height:auto;padding:26px var(--m) 30px;gap:28px}.ix a[aria-current]{transform:none;color:#c9bbff}.ix a[aria-current]::before{display:none}.ix a{padding:11px 0;border-top:1px solid #6a52cf;font-size:26px}.ct{border-top:1px solid #6a52cf;padding-top:14px}}
+@media(max-width:900px){.tela{grid-template-columns:minmax(0,1fr)}.lado{position:static;height:auto;border-right:0;padding:26px var(--m) 30px;gap:28px}.ix a[aria-current]{transform:none;color:var(--t)}.ix a[aria-current]::before{display:none}.ix a{padding:11px 0;border-top:1px solid var(--f);font-size:26px}.ct{border-top:1px solid var(--f);padding-top:14px}}
 </style>
 </head>
 <body>
@@ -45,32 +45,27 @@ button.im{display:block;width:100%;padding:0;background:none}
 </header>
 
 <style>
-main section{padding:clamp(40px,5vw,84px) var(--m)}
+main section{padding:clamp(40px,5vw,84px) var(--m);border-bottom:1px solid var(--f)}
 .big{font-size:clamp(20px,1.75vw,28px);line-height:1.34;letter-spacing:-.005em;margin-top:clamp(18px,1.8vw,28px);max-width:36ch}
-.mais{max-width:58ch;margin-top:18px}.ac{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
+.mais{color:var(--t);max-width:58ch;margin-top:18px}.ac{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
 button.sai{margin:clamp(30px,3.6vw,58px) calc(var(--m)*-1) 0 0;width:calc(100% + var(--m))}
-.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:clamp(16px,2vw,32px)}figcaption{padding-top:10px;line-height:1.4}
-#almox{background:var(--l)}
-#dds{background:var(--e);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:34px clamp(24px,3.4vw,56px)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px);margin-top:clamp(16px,2vw,32px)}figcaption{color:var(--t);padding-top:10px;line-height:1.4}
+#dds{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:34px clamp(24px,3.4vw,56px)}
 #dds iframe{display:block;width:100%;height:900px;border:0;background:#fff}#dds .leg{margin-bottom:12px}#dds .tx{position:sticky;top:clamp(40px,5vw,84px);align-self:start}
-#dds button:hover{background:#fff;color:var(--e)}
-#stockcheck{background:var(--o)}#stockcheck button:not(.im),#ciberscan button:not(.im){background:var(--e);color:#fff}#stockcheck button:not(.im):hover,#ciberscan button:not(.im):hover{background:#fff;color:var(--e)}
-#ciberscan{background:#b29bff}
-#intercompany{background:#fff}
 @media(max-width:1180px){#dds{grid-template-columns:minmax(0,1fr)}#dds iframe{max-width:400px;height:940px}#dds .tx{position:static}}
 @media(max-width:600px){.dois{grid-template-columns:minmax(0,1fr)}button.sai{margin-left:calc(var(--m)*-1);width:calc(100% + var(--m)*2)}}
 </style>
 <main>
 <section id="almox"><h2>Almox</h2>
-  <p class="big">O estoque sai do SAP em planilha. O Almox lê essa planilha e cuida do resto: quem pediu, o que saiu, para qual ordem de serviço e quando vai faltar.</p>
-  <p class="mais">A requisição baixa o saldo e já gera a folha preenchida em Word. Se tiver EPI, passa antes pela segurança do trabalho. Depois, um script VBS leva os lançamentos de volta para o SAP.</p>
+  <p class="big">Fiz o Almox para parar de usar só papel e planilhas que não tinham fim. Eu queria um sistema que acabasse com a pilha de papéis que não parava de crescer na minha mesa.</p>
+  <p class="mais">Ele lê a planilha de saldo do SAP e controla quem pediu, o que saiu, para qual ordem de serviço e quando vai faltar. A requisição baixa o saldo e já gera a folha preenchida em Word. Se tiver EPI, passa antes pela segurança do trabalho. Depois, um script VBS leva os lançamentos de volta para o SAP.</p>
   <div class="ac"><button data-abrir="almox">Abrir o Almox</button></div>
   <button class="im sai" data-abrir="almox" aria-label="Abrir o Almox"><img src="img/almox.jpg" width="1520" height="950" alt="Painel do Almox"></button>
   <div class="dois"><figure><img src="img/almox-abc.jpg" width="1280" height="860" loading="lazy" alt="Tela da curva ABC"><figcaption>Curva ABC: poucos materiais levam quase todo o dinheiro.</figcaption></figure><figure><img src="img/almox-sap.jpg" width="1280" height="860" loading="lazy" alt="Tela de lançamento no SAP"><figcaption>Planilha e script para lançar no SAP.</figcaption></figure></div>
 </section>
 <section id="dds"><div class="tx"><h2>DDS online</h2>
-  <p class="big">Todo dia tem conversa de segurança antes do trabalho, e todo mundo precisa assinar. Com motorista na estrada, a folha de papel não chega.</p>
-  <p class="mais">O facilitador escreve o assunto e manda um link no grupo. Cada um assina com o dedo no próprio celular, e o formulário em PDF sai pronto com as assinaturas.</p>
+  <p class="big">Quando havia um DDS, os caminhoneiros não conseguiam assinar a folha de presença. Criei este site para resolver isso.</p>
+  <p class="mais">DDS é o Diálogo Diário de Segurança. O facilitador escreve o assunto e manda um link no grupo. Cada um assina com o dedo no próprio celular, e o formulário em PDF sai pronto com as assinaturas.</p>
   <div class="ac"><button data-abrir="dds">Abrir como facilitador</button></div></div>
   <div><p class="leg">Esta é a tela do motorista. Pode assinar.</p><iframe src="demos/dds/assinar.html" loading="lazy" title="Tela de assinatura do DDS, demonstração"></iframe></div>
 </section>
@@ -92,13 +87,13 @@ button.sai{margin:clamp(30px,3.6vw,58px) calc(var(--m)*-1) 0 0;width:calc(100% +
 </section>
 
 <style>
-.end{background:var(--l);padding:clamp(40px,5vw,84px) var(--m) clamp(28px,3vw,48px)}
-.end .em{font-stretch:100%;font-weight:800;letter-spacing:-.04em;line-height:1.05;font-size:clamp(25px,4.75vw,84px);margin:10px 0 24px;white-space:nowrap}.end .em a{text-decoration:none}.end .em a:hover{text-decoration:underline;text-decoration-thickness:.06em}
+.end{padding:clamp(40px,5vw,84px) var(--m) clamp(28px,3vw,48px)}
+.end .em{font-stretch:100%;font-weight:800;letter-spacing:-.04em;line-height:1.05;font-size:clamp(25px,4.75vw,84px);margin:10px 0 24px;white-space:nowrap}.end .em a{text-decoration:none;color:var(--o)}.end .em a:hover{text-decoration:underline;text-decoration-thickness:.06em}
 .end dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;margin:clamp(40px,5vw,80px) 0}.end dd a{display:inline-block;padding:6px 0;font-size:clamp(18px,1.5vw,24px);font-weight:600}
-.end small{display:block;font-size:15px;max-width:70ch}
+.end dt,.end small{color:var(--t)}.end small{display:block;font-size:15px;max-width:70ch}
 @media(min-width:901px){.end .em{font-size:clamp(34px,4.75vw,96px)}}@media(max-width:600px){.end dl{grid-template-columns:minmax(0,1fr)}}
-#v{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--v);color:#fff}#v[open]{display:flex;flex-direction:column}
-#v header{display:flex;align-items:stretch;padding-left:clamp(14px,2vw,24px)}#v h2{font:700 18px/54px Archivo,Arial,sans-serif;letter-spacing:0;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#v h2 small{font-weight:400;font-size:15px;color:var(--l);margin-left:10px}
+#v{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:var(--e);color:#fff}#v[open]{display:flex;flex-direction:column}
+#v header{display:flex;align-items:stretch;padding-left:clamp(14px,2vw,24px)}#v h2{font:700 18px/54px Archivo,Arial,sans-serif;letter-spacing:0;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#v h2 small{font-weight:400;font-size:15px;color:var(--t);margin-left:10px}
 #v button{background:none;color:#fff;font-weight:500}#v button[aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}#v #x{background:var(--o);color:var(--e);font-weight:700}
 #v iframe{flex:1;width:100%;border:0;background:#fff}#v.cel iframe{width:min(390px,100%);margin:0 auto}
 @media(max-width:760px){#v .t,#v h2 small{display:none}}
