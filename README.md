@@ -1,6 +1,6 @@
 # Portfólio de Sóstenes Gomes
 
-Sistemas web e automações para almoxarifado, frota e segurança do trabalho.
+Análise de dados, automações e sistemas web com Python, Excel e VBS.
 
 Site: https://azksos.github.io
 

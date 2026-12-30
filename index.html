@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
-<meta name="description" content="Portfólio de Sóstenes Gomes: sistemas web e automações para almoxarifado, frota e segurança do trabalho, com Python, Excel e VBS.">
+<meta name="description" content="Portfólio de Sóstenes Gomes: análise de dados, automações e sistemas web com Python, Excel e VBS.">
 <meta name="theme-color" content="#1c0f52">
 <link rel="icon" href="img/logo-icone.svg" type="image/svg+xml">
 <style>
@@ -39,12 +39,15 @@ button.im{display:block;width:100%;padding:0;background:none}
 <div class="tela">
 <header class="lado" id="inicio">
   <img src="img/logo-completa-branca.svg" width="3742" height="1000" alt="Assinatura de Sóstenes Gomes">
-  <h1><b>Sóstenes Gomes.</b> Faço sistemas web e automações para almoxarifado, frota e segurança do trabalho, com Python, Excel e VBS.</h1>
-  <nav class="ix" aria-label="Projetos"><a href="#almox">Almox</a><a href="#dds">DDS online</a><a href="#stockcheck">StockCheck</a><a href="#ciberscan">CiberScan</a><a href="#intercompany">SAP Intercompany</a></nav>
+  <h1><b>Sóstenes Gomes.</b> Faço análise de dados, automações e sistemas web com Python, Excel e VBS.</h1>
+  <nav class="ix" aria-label="Projetos"><a href="#faco">O que eu faço</a><a href="#almox">Almox</a><a href="#dds">DDS online</a><a href="#stockcheck">StockCheck</a><a href="#ciberscan">CiberScan</a><a href="#intercompany">SAP Intercompany</a></nav>
   <nav class="ct" aria-label="Contatos"><a href="https://wa.me/5599992303317">WhatsApp</a><a href="#contato">E-mail</a><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">LinkedIn</a><a href="https://github.com/azksos">GitHub</a></nav>
 </header>
 
 <style>
+.fz{display:grid;margin-top:clamp(24px,3vw,46px)}.fz div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:6px 30px;padding:clamp(18px,1.8vw,28px) 0;border-top:1px solid var(--f)}
+.fz dt{font-stretch:122%;font-weight:700;font-size:clamp(21px,1.75vw,29px);line-height:1.15;letter-spacing:-.025em;color:var(--o)}.fz dd{max-width:52ch}
+@media(max-width:600px){.fz div{grid-template-columns:minmax(0,1fr)}}
 main section{padding:clamp(40px,5vw,84px) var(--m);border-bottom:1px solid var(--f)}
 .big{font-size:clamp(20px,1.75vw,28px);line-height:1.34;letter-spacing:-.005em;margin-top:clamp(18px,1.8vw,28px);max-width:36ch}
 .mais{color:var(--t);max-width:58ch;margin-top:18px}.ac{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:28px}
@@ -56,6 +59,11 @@ button.sai{margin:clamp(30px,3.6vw,58px) calc(var(--m)*-1) 0 0;width:calc(100% +
 @media(max-width:600px){.dois{grid-template-columns:minmax(0,1fr)}button.sai{margin-left:calc(var(--m)*-1);width:calc(100% + var(--m)*2)}}
 </style>
 <main>
+<section id="faco"><h2>O que eu faço</h2>
+  <dl class="fz"><div><dt>Análise de dados</dt><dd>Transformo planilhas e exportações de sistemas em painéis e relatórios que mostram para onde vai o dinheiro, o que mudou e o que precisa de atenção.</dd></div>
+  <div><dt>Automação</dt><dd>Scripts em Python e VBS que fazem o trabalho repetitivo: preencher documentos, montar planilhas, cruzar informações e lançar dados em sistemas como o SAP.</dd></div>
+  <div><dt>Sistemas web</dt><dd>Sites que substituem papel e planilha solta, funcionam no computador e no celular e geram Excel, Word e PDF.</dd></div></dl>
+</section>
 <section id="almox"><h2>Almox</h2>
   <p class="big">Ajuda a controlar o almoxarifado em um só lugar: quem pediu, o que saiu, para qual ordem de serviço e quando o material vai faltar.</p>
   <p class="mais">A requisição baixa o saldo na hora e já sai com a folha preenchida em Word. O EPI passa pela aprovação da segurança do trabalho. No final, um script VBS lança tudo no SAP, sem redigitar.</p>
