@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CyberScan Pro</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:16px;padding:16px;background:#3a4657;font:15px/1.5 Roboto,"Segoe UI",system-ui,sans-serif;color:#dce4ee}
+main{width:min(500px,calc(100vw - 32px));background:#242424;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.bar{background:#1a1a1a;padding:9px 14px;font-size:13px;display:flex;justify-content:space-between}
+.in{padding:20px 24px 26px;display:grid;justify-items:center;gap:18px}
+h1{font-size:24px;font-weight:400;margin:0}
+input{width:min(300px,100%);height:44px;border-radius:6px;border:2px solid #565b5e;background:#343638;color:#dce4ee;padding:0 10px;font:16px inherit;font-family:inherit}
+.p{width:100%;max-width:400px;height:8px;border-radius:9px;background:#4a4d50;overflow:hidden}.p i{display:block;height:100%;width:0;background:#1f6aa5;transition:width .15s}
+button{height:44px;padding:0 22px;border:0;border-radius:6px;background:#1f6aa5;color:#fff;font:15px inherit;font-family:inherit;cursor:pointer}button:hover{background:#144870}button:disabled{background:#1f538d;color:#a8b3bd;cursor:default}
+:focus-visible{outline:3px solid #ffd447;outline-offset:2px}
+pre{width:100%;max-width:400px;height:200px;margin:0;background:#1d1e1e;border-radius:6px;padding:10px 12px;overflow:auto;font:14px/1.6 inherit;font-family:inherit;white-space:pre-wrap}
+.n{max-width:500px;text-align:center;margin:0}
+</style></head><body>
+<main><div class="bar"><span>CyberScan Pro - v1.1</span></div><div class="in">
+<h1>Scanner de Portas</h1>
+<input id="ip" aria-label="IP do alvo" value="192.0.2.10" placeholder="IP do Alvo (ex: 8.8.8.8)">
+<div class="p" id="pg" role="progressbar" aria-label="Progresso da varredura" aria-valuemin="0" aria-valuemax="100"><i id="b"></i></div>
+<button id="go">Iniciar Varredura</button>
+<pre id="t" aria-live="polite" tabindex="0" aria-label="Resultado"></pre></div></main>
+<p class="n">Simulação: nenhuma rede é acessada e os resultados são inventados.</p>
+<script>
+{
+  const portas = [21, 22, 23, 25, 53, 80, 110, 139, 443, 445, 3306, 3389, 8080], $ = i => document.getElementById(i);
+  $('go').onclick = async () => {
+    const alvo = $('ip').value.trim(); if (!alvo) return;
+    const semente = [...alvo].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7);
+    $('go').disabled = true; $('t').textContent = '';
+    for (const [i, p] of portas.entries()) {
+      const pct = (i + 1) / portas.length * 100;
+      $('b').style.width = pct + '%'; $('pg').setAttribute('aria-valuenow', Math.round(pct));
+      await new Promise(r => setTimeout(r, 220));
+      if ([22, 80, 443].includes(p) || (semente + p) % 7 === 0) $('t').textContent += `[+] Porta ${p}: ABERTA\n`;
+    }
+    $('t').textContent += '\n[!] Varredura completa.'; $('go').disabled = false;
+  };
+}
+</script></body></html>

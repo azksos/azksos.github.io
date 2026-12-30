@@ -1,0 +1,26 @@
+<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><script src="../demo.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Presença no DDS · Diálogo Diário de Segurança</title>
+<link rel="icon" href="static/icone-aba.svg" type="image/svg+xml"><link rel="alternate icon" href="static/favicon.ico">
+<link rel="apple-touch-icon" href="static/icone.png"><meta name="theme-color" content="#ffffff"><meta name="apple-mobile-web-app-title" content="DDS">
+<link rel="stylesheet" href="static/estilo.css"></head><body>
+
+<header class="topo"><div><span class="marca"><img src="static/icone.svg" alt=""><span>Diálogo Diário<br>de Segurança</span></span>
+<span class="empresa" style="font:700 15px Figtree,sans-serif;color:#073b42;height:auto">Transportadora Modelo</span>
+</div></header>
+<main class="estreito">
+
+
+<div class="capa"><svg class="petalas" style="right:24px;bottom:0;width:108px" viewBox="0 0 160 84" preserveAspectRatio="xMaxYMax" aria-hidden="true"><g transform="translate(0 7)"><path d="M14 66a43 43 0 0 1 86 0z" fill="#f5b432"/><path d="M57 23a43 43 0 0 1 43 43H78c0-18-7-33-21-43z" fill="#d9951a"/><path d="M48 66V24c0-5 3-8 7-8h5c4 0 7 3 7 8v42z" fill="#ffd274"/><path d="M4 66h108c3 0 5 2 5 5s-2 6-5 6H10c-5 0-8-3-8-7 0-2 1-4 2-4z" fill="#f5b432"/><path d="M4 73c1 3 3 4 6 4h102c3 0 5-2 5-5z" fill="#d9951a"/></g><path d="M135 28h8l12 49h-32z" fill="#ea5c50"/><path d="M131.500 42h15l2.900 12h-20.800z" fill="#fff"/><path d="M118 77h42v7h-42z" fill="#c9443a"/><path d="M0 77h118v7H0z" fill="none"/></svg><p class="suave" style="margin-bottom:6px">DDS de 30/12/2026</p><p class="assunto">Ponto cego e manobra em pátio
+Comunicação com o ajudante</p><p class="suave">Com Larissa Mendes</p></div>
+
+<form class="caixa" id="form-assin" method="post" action="#"><input type="hidden" name="pessoa" value="1">
+<h1 style="margin-bottom:2px">Tiago Moreira Leal</h1><p class="suave">Motorista Carreteiro</p>
+<p>Declaro que recebi as informações de segurança do trabalho, saúde do trabalho e meio ambiente, conforme procedimentos realizados nesta data.</p>
+<p><b>Assine com o dedo no quadro:</b></p><div class="pad"><canvas id="pad" aria-label="Quadro de assinatura"></canvas><span>Tiago Moreira Leal</span></div>
+<div class="msg erro" id="assin-erro" role="alert" hidden></div>
+<div class="acoes"><button id="assin-ok" disabled>Confirmar assinatura</button><button type="button" class="sec" id="assin-limpar">Limpar</button></div></form>
+<form method="post" action="#"><button class="link" name="trocar" value="1">Não é você? Trocar de pessoa</button></form>
+<script src="static/assinatura.js"></script>
+
+<script>{ const v = document.getElementById('ver'); if (v) v.onchange = () => document.querySelectorAll('.senha').forEach(i => i.type = v.checked ? 'text' : 'password'); }</script></main></body></html>

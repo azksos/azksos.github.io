@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <script src="../demo.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StockCheck | Inventário MB52</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon">SC</span><div><strong>StockCheck</strong><small>Inventário MB52</small></div></div>
+    <nav>
+      <button class="nav active" data-target="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav" data-target="importacao">⇧ <span>Importar MB52</span></button>
+      <button class="nav" data-target="conferencia">✓ <span>Conferência</span></button>
+      <button class="nav" data-target="historico">≡ <span>Histórico</span></button>
+    </nav>
+    <div class="sidebar-footer"><span class="dot"></span> Demonstração</div>
+  </aside>
+
+  <main>
+    <header>
+      <button id="menuBtn" class="menu-btn">☰</button>
+      <div><h1 id="pageTitle">Dashboard</h1><p>Controle e conferência do estoque do almoxarifado</p></div>
+      <div class="user">
+        <span id="currentUser">Usuário</span>
+      </div>
+    </header>
+
+    <section id="dashboard" class="page active">
+      <div class="hero"><div><span class="eyebrow">VISÃO GERAL</span><h2>Conferência rápida, segura e rastreável.</h2><p>Importe a planilha, procure o material e registre a condição física encontrada.</p></div><button class="primary go-check">Iniciar conferência</button></div>
+      <div class="kpis">
+        <article><span>Linhas na base</span><strong id="kpiItems">0</strong><small>Registros do inventário</small></article>
+        <article><span>SKUs únicos</span><strong id="kpiSkus">0</strong><small>Materiais disponíveis</small></article>
+        <article><span>Conferências</span><strong id="kpiChecks">0</strong><small>Registros realizados</small></article>
+        <article class="danger"><span>Divergências pendentes</span><strong id="kpiDivergences">0</strong><small>Aguardando correção no SAP</small></article>
+      </div>
+      <div class="panel"><div class="panel-head"><div><h3>Última importação</h3><p id="lastImport">Nenhuma planilha importada</p></div><button class="secondary go-import">Importar planilha</button></div></div>
+    </section>
+
+    <section id="importacao" class="page">
+      <div class="panel narrow"><span class="eyebrow">ETAPA 1</span><h2>Importar planilha MB52</h2><p>São reconhecidas as colunas Centro, Material, Depósito, Lote, Posição no depósito e Utilização livre. <strong>A importação não apaga dados anteriores</strong>: linhas existentes são atualizadas e linhas novas são adicionadas.</p>
+        <label class="dropzone" id="dropzone"><input type="file" id="excelFile" accept=".xlsx,.xls"><span class="upload-icon">⇧</span><strong>Escolha ou arraste a planilha</strong><small id="fileName">Arquivos XLSX ou XLS</small></label>
+        <button id="importBtn" class="primary" disabled>Importar planilha</button>
+        <div id="importMessage" class="message hidden"></div>
+      </div>
+    </section>
+
+    <section id="conferencia" class="page">
+      <div class="search-panel">
+        <div><span class="eyebrow">ETAPA 2</span><h2>Localizar material</h2></div>
+        <div class="search-row"><input id="searchInput" placeholder="Digite SKU, lote, posição ou descrição"><button id="searchBtn" class="primary">Buscar</button></div>
+        <div class="filter-row">
+          <label>Centro<select id="filterCenter"><option value="">Todos</option></select></label>
+          <label>Depósito<select id="filterWarehouse"><option value="">Todos</option></select></label>
+        </div>
+      </div>
+      <div id="searchMessage" class="message info">Importe uma planilha e pesquise um material.</div>
+      <div id="results" class="results"></div>
+      <div id="checkPanel" class="panel hidden">
+        <div class="panel-head"><div><span class="eyebrow">ETAPA 3</span><h2>Conferir material selecionado</h2></div><span id="selectedSku" class="sku-pill"></span></div>
+        <div class="comparison">
+          <div class="system-data"><h3>Dados atuais da base</h3><div id="systemFields"></div></div>
+          <form id="checkForm"><h3>Dados encontrados no físico</h3>
+            <div class="form-grid"><label>Centro<input id="actualCenter" required></label><label>Depósito<input id="actualWarehouse" required></label><label>Lote<input id="actualBatch"></label><label>Posição<input id="actualPosition"></label><label>Quantidade física<input id="actualQuantity" type="number" step="any" required></label><label class="full">Observação<input id="actualNote" placeholder="Motivo ou comentário opcional"></label></div>
+            <button class="primary" type="submit">Salvar conferência e atualizar base</button>
+          </form>
+        </div><div id="checkMessage" class="message hidden"></div>
+      </div>
+    </section>
+
+    <section id="historico" class="page">
+      <div class="panel"><div class="panel-head"><div><span class="eyebrow">AUDITORIA</span><h2>Histórico de conferências</h2><p>A exportação padrão traz só as divergências ainda pendentes de correção no SAP.</p></div><div class="export-links"><a class="secondary button-link" href="#" data-demo>Exportar pendências (SAP)</a><a class="secondary button-link" href="#" data-demo>Exportar histórico completo</a></div></div><div class="table-wrap"><table><thead><tr><th>Data</th><th>Usuário</th><th>SKU</th><th>Status</th><th>Campos alterados</th></tr></thead><tbody id="historyBody"></tbody></table></div></div>
+    </section>
+  </main>
+  <script src="api-demo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sóstenes Gomes, portfólio</title>
+<meta name="description" content="Portfólio de Sóstenes Gomes: sistemas web e automações para almoxarifado, frota e segurança do trabalho, com Python, Excel e VBS.">
+<link rel="icon" href="img/logo-icone.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Archivo;src:url(font/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0a13);--ink:light-dark(#14101f,#f3f1fa);--sub:light-dark(#57516a,#b3adc7);--v:#3d22b0;--y:#ffd447;--m:clamp(16px,3.4vw,56px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-stretch:66%;font-weight:700;line-height:.92;letter-spacing:-.01em}
+img{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:3px}
+button{font:600 17px/1 Archivo,Arial,sans-serif;min-height:52px;padding:0 22px;border:0;border-radius:0;cursor:pointer;background:var(--y);color:#14101f}
+button:hover{background:#fff}
+button.im{display:block;width:100%;padding:0;background:none;text-align:left;color:inherit;font-weight:400}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--v);color:#fff;padding:0 var(--m) clamp(26px,3.4vw,54px)}
+.hero nav{display:flex;justify-content:space-between;gap:20px;padding:10px 0}.hero nav a{padding:10px 0}.hero nav span{display:flex;gap:22px}
+.hero img{width:calc(100% + var(--m)*1.3);max-width:none;margin:clamp(34px,4vw,60px) calc(var(--m)*-.65) clamp(30px,4vw,60px);animation:esc 2.2s cubic-bezier(.6,.05,.3,1) backwards .15s}
+@keyframes esc{from{clip-path:inset(-5% 100% -5% 0)}to{clip-path:inset(-5% 0 -5% 0)}}
+.hero h1{font:400 clamp(21px,2.35vw,36px)/1.28 Archivo,Arial,sans-serif;letter-spacing:-.01em;max-width:44ch}
+</style>
+<header class="hero" id="inicio">
+  <nav aria-label="Principal"><a href="#inicio">Sóstenes Gomes</a><span><a href="#projetos">Projetos</a><a href="#contato">Contato</a></span></nav>
+  <img src="img/logo-completa-branca.svg" width="3742" height="1000" alt="Assinatura de Sóstenes Gomes">
+  <h1>Sou Sóstenes Gomes. Faço sistemas web e automações para almoxarifado, frota e segurança do trabalho, com Python, Excel e VBS.</h1>
+</header>
+
+<style>
+.ix a{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr) minmax(0,3fr);gap:6px 24px;align-items:baseline;padding:clamp(12px,1.3vw,20px) var(--m);border-bottom:1px solid light-dark(#cfcadd,#352e4b);text-decoration:none}
+.ix h3{font-size:clamp(38px,5vw,82px)}.ix a:hover{background:var(--c);color:#fff}.ix i{font-style:normal;color:var(--sub)}.ix a:hover i{color:#fff}
+.aviso{padding:18px var(--m) 60px;color:var(--sub);max-width:calc(70ch + var(--m)*2)}
+@media(max-width:700px){.ix a{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav class="ix" id="projetos" aria-label="Projetos">
+  <a href="#almox" style="--c:#006b76"><h3>Almox</h3><span>Controle do almoxarifado</span><i>Python, Excel, VBS</i></a>
+  <a href="#dds" style="--c:#073b42"><h3>DDS online</h3><span>Lista de presença assinada no celular</span><i>Python, PDF</i></a>
+  <a href="#stockcheck" style="--c:#0f55bd"><h3>StockCheck</h3><span>Conferência de inventário</span><i>Python, JavaScript</i></a>
+  <a href="#ciberscan" style="--c:#23272e"><h3>CiberScan</h3><span>Scanner de portas</span><i>Python, CustomTkinter</i></a>
+  <a href="#intercompany" style="--c:#3d22b0"><h3>SAP Intercompany</h3><span>Pedidos entre filiais</span><i>Python, FastAPI</i></a>
+</nav>
+<p class="aviso">Dá para abrir e mexer nos quatro primeiros, sem login. Troquei pessoas, empresas, materiais e valores por dados inventados, e nada do que você fizer fica gravado.</p>
+
+<style>
+.p{background:var(--c);color:#fff;padding:clamp(34px,4.4vw,76px) var(--m)}
+.p h2{font-size:clamp(68px,14.6vw,250px);line-height:.8;margin-left:-.03em}
+.p p{max-width:56ch}.p p+p{margin-top:1em}.big{font-size:clamp(20px,1.9vw,29px);line-height:1.3;letter-spacing:-.005em}
+.ac{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:28px}
+.al .t{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:26px clamp(24px,5vw,90px);margin:clamp(28px,3.4vw,54px) 0 clamp(34px,4.4vw,70px)}
+.al .wide{margin:0 calc(var(--m)*-1);width:calc(100% + var(--m)*2)}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.5vw,24px);margin-top:clamp(20px,2.4vw,40px)}figure{margin:0}figcaption{padding-top:10px;line-height:1.35}
+@media(max-width:800px){.al .t{grid-template-columns:minmax(0,1fr)}.tri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:calc(var(--m)*-1);padding-bottom:8px}.tri figure{flex:none;width:82%;scroll-snap-align:start}}
+</style>
+<main>
+<section class="p al" id="almox" style="--c:#006b76">
+  <h2>Almox</h2>
+  <div class="t"><p class="big">O estoque sai do SAP em planilha. O Almox lê essa planilha e cuida do resto: quem pediu, o que saiu, para qual ordem de serviço e quando vai faltar.</p>
+  <div><p>A requisição baixa o saldo e já gera a folha preenchida em Word. Se tiver EPI, passa antes pela segurança do trabalho.</p><p>Depois, um script VBS leva os lançamentos de volta para o SAP.</p><div class="ac"><button data-abrir="almox">Abrir o Almox</button></div></div></div>
+  <button class="im wide" data-abrir="almox" aria-label="Abrir o Almox"><img src="img/almox.jpg" width="1520" height="950" alt="Painel do Almox"></button>
+  <div class="tri"><figure><img src="img/almox-abc.jpg" width="1280" height="860" loading="lazy" alt="Tela da curva ABC"><figcaption>Curva ABC: poucos materiais levam quase todo o dinheiro.</figcaption></figure><figure><img src="img/almox-prev.jpg" width="1280" height="860" loading="lazy" alt="Tela de previsão de falta"><figcaption>Previsão de falta, pelo ritmo das retiradas.</figcaption></figure><figure><img src="img/almox-sap.jpg" width="1280" height="860" loading="lazy" alt="Tela de lançamento no SAP"><figcaption>Planilha e script para lançar no SAP.</figcaption></figure></div>
+</section>
+
+<style>
+.dd{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:30px clamp(30px,6vw,110px);align-items:end}
+.dd h2{font-size:clamp(68px,12.4vw,212px)}.dd .x{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:46px}
+.dd iframe{display:block;width:100%;height:880px;border:0;background:#fff}.dd .leg{padding-bottom:12px}
+@media(max-width:900px){.dd iframe{height:940px}.dd{grid-template-columns:minmax(0,1fr)}.dd>div:last-child{max-width:420px}}
+</style>
+<section class="p dd" id="dds" style="--c:#073b42">
+  <div class="x"><h2>DDS<br>online</h2><div><p class="big">Todo dia tem conversa de segurança antes do trabalho, e todo mundo precisa assinar. Com motorista na estrada, a folha de papel não chega.</p><p>O facilitador escreve o assunto e manda um link no grupo. Cada um assina com o dedo no próprio celular, e o formulário em PDF sai pronto com as assinaturas.</p><div class="ac"><button data-abrir="dds">Abrir como facilitador</button></div></div></div>
+  <div><p class="leg">Esta é a tela do motorista. Pode assinar.</p><iframe src="demos/dds/assinar.html" loading="lazy" title="Tela de assinatura do DDS, demonstração"></iframe></div>
+</section>
+
+<style>
+.sc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.4vw,40px)}
+.sc h2{grid-column:1/-1;font-size:clamp(62px,14.6vw,250px)}.sc .a{grid-column:1/9;margin-left:calc(var(--m)*-1);width:calc(100% + var(--m))}.sc .b{grid-column:9/-1}
+@media(max-width:800px){.sc .a,.sc .b{grid-column:1/-1}.sc .a{width:calc(100% + var(--m)*2)}}
+</style>
+<section class="p sc" id="stockcheck" style="--c:#0f55bd">
+  <h2>StockCheck</h2>
+  <button class="im a" data-abrir="stockcheck" aria-label="Abrir o StockCheck"><img src="img/stock-2.jpg" width="1520" height="950" loading="lazy" alt="Histórico de conferências do StockCheck"></button>
+  <div class="b"><p class="big">O sistema diz que tem 414 na prateleira. Você conta e acha 400.</p><p>O StockCheck registra a diferença e deixa pendente até alguém corrigir no SAP. Na próxima importação da planilha MB52, o que foi corrigido sai da lista sozinho.</p><p>Procure por “rolamento” e faça a sua contagem.</p><div class="ac"><button data-abrir="stockcheck">Abrir o StockCheck</button></div></div>
+</section>
+
+<style>
+.ci{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0}.ci>div{padding:clamp(34px,4.4vw,76px) var(--m);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.ci h2{font-size:clamp(62px,8.4vw,146px)}.ci button.im{height:100%}.ci img{height:100%;min-height:330px;object-fit:cover}
+.sp h2{font-size:clamp(58px,11.3vw,194px)}.sp .f{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px clamp(24px,5vw,90px);margin-top:clamp(28px,3.4vw,54px)}
+@media(max-width:800px){.ci,.sp .f{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="p ci" id="ciberscan" style="--c:#23272e">
+  <div><h2>CiberScan</h2><div><p class="big">Um programa de computador que testa 13 portas comuns de um endereço e mostra quais estão abertas.</p><p>Fiz para estudar segurança. A versão daqui é uma simulação e não acessa rede nenhuma.</p><div class="ac"><button data-abrir="ciberscan">Abrir o CiberScan</button><a href="https://github.com/azksos/CiberSecurity">Código no GitHub</a></div></div></div>
+  <button class="im" data-abrir="ciberscan" aria-label="Abrir o CiberScan"><img src="img/ciberscan.jpg" width="1100" height="600" loading="lazy" alt="Janela do CiberScan"></button>
+</section>
+<section class="p sp" id="intercompany" style="--c:#3d22b0">
+  <h2>SAP Intercompany</h2>
+  <div class="f"><p class="big">Pedido entre filiais, digitado à mão no SAP, um por um. Aqui os dados entram por um site e os scripts em Python criam o pedido.</p><div><p>Este não tem demonstração.</p><div class="ac" style="margin-top:14px"><a href="https://github.com/azksos/SapAutoma-o">Ver no GitHub</a></div></div></div>
+</section>
+</main>
+
+<style>
+.end{background:var(--y);color:#14101f;padding:clamp(34px,4.4vw,76px) var(--m) clamp(26px,3vw,44px)}
+.end h2{font-size:clamp(22px,2vw,30px);font-stretch:100%;font-weight:400;letter-spacing:0;line-height:1.3}
+.em{font-stretch:66%;font-weight:700;letter-spacing:-.01em;line-height:1;font-size:clamp(40px,10.4vw,178px);margin:16px 0 24px;white-space:nowrap}.em a{text-decoration:none}.em a:hover{text-decoration:underline;text-decoration-thickness:.05em}
+.end button{background:#14101f;color:#fff}.end button:hover{background:var(--v)}
+.end dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 30px;margin:clamp(50px,7vw,120px) 0 0}.end dd{margin:0;font-size:clamp(20px,1.9vw,29px);line-height:1.3;overflow-wrap:anywhere}.end dd a{display:inline-block;padding:6px 0}
+@media(max-width:700px){.end dl{grid-template-columns:minmax(0,1fr)}}
+#v{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#14101f;color:#fff}#v[open]{display:flex;flex-direction:column}
+#v header{display:flex;align-items:stretch;padding-left:clamp(14px,2vw,24px)}#v h2{font:600 18px/52px Archivo,Arial,sans-serif;letter-spacing:0;margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#v h2 small{font-weight:400;font-size:15px;color:#bdb6d3;margin-left:10px}
+#v button{background:none;color:#fff;font-weight:500}#v button[aria-pressed=true]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}#v #x{background:var(--y);color:#14101f;font-weight:600}
+#v iframe{flex:1;width:100%;border:0;background:#fff}#v.cel iframe{width:min(390px,100%);margin:0 auto}
+@media(max-width:760px){#v .t,#v h2 small{display:none}}
+</style>
+<footer class="end" id="contato"><h2>Para falar comigo:</h2>
+  <p class="em"><a id="em" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sostensapllo@gmail.com">sostensapllo@gmail.com</a></p>
+  <button id="cp" aria-label="Copiar o e-mail">Copiar</button>
+  <dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5599992303317">(99) 99230-3317</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">sóstenes-gomes</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/azksos">azksos</a></dd></div></dl>
+</footer>
+
+<dialog id="v" aria-labelledby="vt"><header><h2 id="vt"></h2><button class="t" id="pc" aria-pressed="true">Computador</button><button class="t" id="cel" aria-pressed="false">Celular</button><button id="x">Fechar</button></header><iframe id="f" title="Demonstração"></iframe></dialog>
+
+<script>
+{
+  const D = { almox: ['Almox', 'almox/index.html'], dds: ['DDS online', 'dds/index.html'], assinar: ['Assinatura do DDS', 'dds/assinar.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
+  const $ = i => document.getElementById(i), v = $('v'), f = $('f');
+  const tela = cel => { v.classList.toggle('cel', cel); $('cel').setAttribute('aria-pressed', cel); $('pc').setAttribute('aria-pressed', !cel); };
+  const abrir = (k, cel) => {
+    const d = D[k];
+    $('vt').innerHTML = d[0] + '<small>dados fictícios</small>';
+    f.title = 'Demonstração: ' + d[0]; tela(cel); f.src = 'demos/' + d[1];
+    v.showModal(); document.documentElement.style.overflow = 'hidden';
+  };
+  document.addEventListener('click', e => { const b = e.target.closest('[data-abrir]'); if (b) abrir(b.dataset.abrir, b.dataset.tela === 'cel'); });
+  $('cp').onclick = async () => {
+    let ok = true;
+    try { await navigator.clipboard.writeText('sostensapllo@gmail.com'); } catch (e) { ok = false; getSelection().selectAllChildren($('em')); }
+    $('cp').textContent = ok ? 'Copiado' : 'Selecionado'; setTimeout(() => { $('cp').textContent = 'Copiar'; }, 2000);
+  };
+  $('x').onclick = () => v.close(); $('pc').onclick = () => tela(false); $('cel').onclick = () => tela(true);
+  v.addEventListener('close', () => { f.src = 'about:blank'; document.documentElement.style.overflow = ''; });
+}
+</script>
+</body>
+</html>
