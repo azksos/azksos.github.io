@@ -1,6 +1,6 @@
 # Portfólio de Sóstenes Gomes
 
-Análise de dados, automações e sistemas web com Python, Excel e VBS.
+Análise de dados, automações e sistemas web com Python, JavaScript, PHP, Excel e VBS.
 
 Site: https://azksos.github.io
 
