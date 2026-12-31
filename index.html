@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5RqqTDTtXUXBqRIKtbZnvUZ1z1SASPaEQeaN1X4sBzE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-k2CaN9oW/k4Vtn2GNxmpkUB6k7dr20Qj+osnkvqabhc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
 <meta name="description" content="Portfólio de Sóstenes Gomes: análise de dados, automações, sistemas web e segurança, com Python, JavaScript, PHP, Excel e VBS.">
@@ -40,7 +40,7 @@ button:hover{background:#fff;color:var(--e)}button.im{display:block;width:100%;p
 <header class="lado" id="inicio">
   <div class="sig"><span></span><img src="img/logo-completa-branca.svg" width="3742" height="1000" alt="Assinatura de Sóstenes Gomes"><i></i></div>
   <h1><b>Sóstenes Gomes.</b> Faço análise de dados, automações e sistemas web com Python, JavaScript, PHP, Excel e VBS.</h1>
-  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#suprimentos">suprimentos</a><a href="#automacoes">automacoes</a><a href="#planilhas">juntar-planilhas</a><a href="#documentos">documentos-em-lote</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
+  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#suprimentos">suprimentos</a><a href="#seguranca">seguranca</a><a href="#automacoes">automacoes</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
   <nav class="ct" aria-label="Contatos"><a href="https://wa.me/5599992303317">WhatsApp</a><a href="#contato">E-mail</a><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">LinkedIn</a><a href="https://github.com/azksos">GitHub</a></nav>
 </header>
 
@@ -85,26 +85,26 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <div class="ac"><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/analises-de-suprimentos">Código no GitHub</a></div>
   <button class="im sai" data-abrir="previsao" aria-label="Abrir as análises de suprimentos"><img src="img/suprimentos.jpg" width="1520" height="950" loading="lazy" alt="Gráfico de consumo real e previsto por mês"></button>
 </section>
+<section id="seguranca"><h2>Análises de segurança</h2>
+  <p class="big">Cinco análises defensivas que transformam registros comuns de TI em uma lista do que corrigir primeiro.</p>
+  <p class="mais">Usam regras simples, que dá para explicar a qualquer gestor, e mostram o motivo de cada alerta. Os números abaixo são do exemplo, com dados fictícios.</p>
+  <div class="cinco">
+    <div><div><h3>Logins suspeitos</h3><p>Alguém tentou, ou conseguiu, entrar com a senha de outro?</p></div><p class="n">1 invasão provável achada em 129 acessos</p><button data-abrir="logins" aria-label="Abrir Logins suspeitos">Abrir</button></div>
+    <div><div><h3>Prioridade de correção</h3><p>Qual falha corrigir primeiro?</p></div><p class="n">5 de 10 falhas fora do prazo</p><button data-abrir="falhas" aria-label="Abrir Prioridade de correção">Abrir</button></div>
+    <div><div><h3>Revisão de acessos</h3><p>Quem tem acesso que não deveria ter?</p></div><p class="n">2 ex-funcionários com conta ativa</p><button data-abrir="acessos" aria-label="Abrir Revisão de acessos">Abrir</button></div>
+    <div><div><h3>E-mails falsos</h3><p>Quais e-mails parecem golpe, e por quê?</p></div><p class="n">3 de 4 golpes retidos, 1 alarme falso</p><button data-abrir="emails" aria-label="Abrir E-mails falsos">Abrir</button></div>
+    <div><div><h3>Backups contra ransomware</h3><p>O que voltaria a funcionar depois de um ataque?</p></div><p class="n">só 2 de 8 sistemas protegidos</p><button data-abrir="backups" aria-label="Abrir Backups contra ransomware">Abrir</button></div>
+  </div>
+  <dl class="ficha"><div><dt>feito com</dt><dd>Python, Excel</dd></div><div><dt>entrada</dt><dd>acessos, falhas, contas, e-mails e backups</dd></div><div><dt>saída</dt><dd>cinco relatórios em Excel</dd></div></dl>
+  <div class="ac"><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/analises-de-seguranca">Código no GitHub</a></div>
+  <button class="im sai" data-abrir="logins" aria-label="Abrir as análises de segurança"><img src="img/seguranca.jpg" width="1520" height="950" loading="lazy" alt="Alertas de logins suspeitos e falhas de senha por origem"></button>
+</section>
 <section id="automacoes"><h2>Automações</h2>
   <p class="big">Cinco scripts que tiram o trabalho repetitivo do escritório do almoxarifado, usando só uma planilha do Excel.</p>
   <p class="mais">Registram entradas e saídas, montam os pedidos de compra, importam a nota fiscal pelo XML, comparam o inventário e fecham o relatório do mês. Na demonstração, importe a nota e veja o estoque mudar.</p>
   <dl class="ficha"><div><dt>feito com</dt><dd>Python, VBS, Excel</dd></div><div><dt>entrada</dt><dd>planilha de estoque, XML da NF-e</dd></div><div><dt>saída</dt><dd>Excel, rascunho no Outlook</dd></div><div><dt>cuidados</dt><dd>cópia de segurança antes de gravar, nota nunca lançada duas vezes</dd></div></dl>
   <div class="ac"><button data-abrir="automacoes">Abrir as automações</button><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/automacao-almoxarifado">Código no GitHub</a></div>
   <button class="im sai" data-abrir="automacoes" aria-label="Abrir as automações"><img src="img/automacoes.jpg" width="1520" height="950" loading="lazy" alt="Relatório mensal e níveis de estoque das automações"></button>
-</section>
-<section id="planilhas"><h2>Juntar planilhas</h2>
-  <p class="big">Ajuda a transformar planilhas de várias filiais, cada uma de um jeito, em uma só.</p>
-  <p class="mais">Reconhece colunas com nomes e ordens diferentes e entende os vários formatos de data e valor. O que está errado ou repetido não some: vai para uma lista com o arquivo, a linha e o motivo. Na demonstração, mude os dados e junte de novo.</p>
-  <dl class="ficha"><div><dt>feito com</dt><dd>Python, Excel</dd></div><div><dt>entrada</dt><dd>Excel e CSV</dd></div><div><dt>saída</dt><dd>Excel com resumo, dados e problemas</dd></div><div><dt>cuidados</dt><dd>não altera os originais, não adivinha valores</dd></div></dl>
-  <div class="ac"><button data-abrir="planilhas">Abrir a demonstração</button><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/juntar-planilhas">Código no GitHub</a></div>
-  <button class="im sai" data-abrir="planilhas" aria-label="Abrir a demonstração de juntar planilhas"><img src="img/planilhas.jpg" width="1520" height="950" loading="lazy" alt="Três planilhas em formatos diferentes e o resultado consolidado"></button>
-</section>
-<section id="documentos"><h2>Documentos em lote</h2>
-  <p class="big">Ajuda a criar dezenas de termos, declarações ou contratos de uma vez, sem copiar e colar.</p>
-  <p class="mais">Cada linha do Excel vira um documento do Word, com a formatação do seu modelo. Se faltar um dado, aquele documento não é gerado e o script avisa qual foi.</p>
-  <dl class="ficha"><div><dt>feito com</dt><dd>Python, Word, Excel</dd></div><div><dt>entrada</dt><dd>modelo do Word e planilha</dd></div><div><dt>saída</dt><dd>um documento do Word por linha</dd></div></dl>
-  <div class="ac"><button data-abrir="documentos">Abrir a demonstração</button><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/documentos-em-lote">Código no GitHub</a></div>
-  <button class="im sai" data-abrir="documentos" aria-label="Abrir a demonstração de documentos em lote"><img src="img/documentos.jpg" width="1520" height="950" loading="lazy" alt="Modelo, dados e documentos prontos"></button>
 </section>
 <section id="stockcheck"><h2>StockCheck</h2>
   <p class="big">Ajuda a comparar o estoque físico com o que está no SAP e a não perder nenhuma divergência.</p>
@@ -140,7 +140,7 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <p class="em"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sostensapllo@gmail.com">sostensapllo@gmail.com</a></p>
   <dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5599992303317">(99) 99230-3317</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">sóstenes-gomes</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/azksos">azksos</a></dd></div></dl>
   <small>Nas demonstrações, pessoas, empresas, materiais e valores são inventados, e nada do que você fizer fica gravado.</small>
-  <small>Versão 2.1, de 31/12/2026</small>
+  <small>Versão 2.2, de 31/12/2026</small>
 </footer>
 </main>
 </div>
@@ -149,12 +149,12 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
 <script>
 {
   /* ao publicar: mude VERSAO, versao.txt e o rodapé. Quem estiver com a página antiga guardada recebe a nova. */
-  const VERSAO = '2.1';
+  const VERSAO = '2.2';
   fetch('versao.txt', { cache: 'no-store' }).then(r => r.ok ? r.text() : VERSAO).then(x => {
     x = x.trim(); const u = new URL(location.href);
     if (x !== VERSAO && /^[\d.]+$/.test(x) && u.searchParams.get('v') !== x) { u.searchParams.set('v', x); location.replace(u); }
   }).catch(() => {});
-  const D = { previsao: ['Previsão de demanda', 'suprimentos/index.html', 'previsao'], ponto: ['Ponto de pedido', 'suprimentos/index.html', 'ponto'], excesso: ['Capital parado', 'suprimentos/index.html', 'excesso'], fornecedores: ['Avaliação de fornecedores', 'suprimentos/index.html', 'fornecedores'], economia: ['Economia em compras', 'suprimentos/index.html', 'economia'], automacoes: ['Automações', 'automacoes/index.html'], planilhas: ['Juntar planilhas', 'planilhas/index.html'], documentos: ['Documentos em lote', 'documentos/index.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
+  const D = { previsao: ['Previsão de demanda', 'suprimentos/index.html', 'previsao'], ponto: ['Ponto de pedido', 'suprimentos/index.html', 'ponto'], excesso: ['Capital parado', 'suprimentos/index.html', 'excesso'], fornecedores: ['Avaliação de fornecedores', 'suprimentos/index.html', 'fornecedores'], economia: ['Economia em compras', 'suprimentos/index.html', 'economia'], automacoes: ['Automações', 'automacoes/index.html'], logins: ['Logins suspeitos', 'seguranca/index.html', 'logins'], falhas: ['Prioridade de correção', 'seguranca/index.html', 'falhas'], acessos: ['Revisão de acessos', 'seguranca/index.html', 'acessos'], emails: ['E-mails falsos', 'seguranca/index.html', 'emails'], backups: ['Backups contra ransomware', 'seguranca/index.html', 'backups'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
   const $ = i => document.getElementById(i), v = $('v'), f = $('f'), calmo = matchMedia('(prefers-reduced-motion: reduce)');
   const tela = cel => { v.classList.toggle('cel', cel); $('cel').setAttribute('aria-pressed', cel); $('pc').setAttribute('aria-pressed', !cel); };
   const abrir = (k, cel) => {
@@ -175,9 +175,9 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   const elo = (t, u) => { const p = linha(''), a = document.createElement('a'); a.href = u; a.textContent = t; p.append(a); };
   const espera = ms => new Promise(r => setTimeout(r, calmo.matches ? 0 : ms));
   const C = {
-    ajuda() { linha('sobre      quem eu sou'); linha('projetos   lista dos projetos'); linha('abrir X    abre um projeto, ex.: abrir planilhas'); linha('scan       verifica a segurança desta página'); linha('contato    como falar comigo'); linha('limpar     limpa a tela'); },
+    ajuda() { linha('sobre      quem eu sou'); linha('projetos   lista dos projetos'); linha('abrir X    abre um projeto, ex.: abrir logins'); linha('scan       verifica a segurança desta página'); linha('contato    como falar comigo'); linha('limpar     limpa a tela'); },
     sobre() { linha('Sóstenes Gomes. Análise de dados, automação, sistemas web e segurança.'); linha('Python, JavaScript, PHP, Excel e VBS.'); },
-    projetos() { ['previsao     previsão de demanda', 'ponto        ponto de pedido', 'excesso      capital parado', 'fornecedores avaliação de fornecedores', 'economia     economia em compras', 'automacoes   cinco scripts para o almoxarifado', 'planilhas    junta planilhas de formatos diferentes', 'documentos   documentos do Word em lote', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
+    projetos() { ['previsao     previsão de demanda', 'ponto        ponto de pedido', 'excesso      capital parado', 'fornecedores avaliação de fornecedores', 'economia     economia em compras', 'logins       logins suspeitos', 'falhas       prioridade de correção', 'acessos      revisão de acessos', 'emails       e-mails falsos', 'backups      backups contra ransomware', 'automacoes   cinco scripts para o almoxarifado', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
     abrir(k) { k = k || ''; if (Object.hasOwn(D, k)) { linha('abrindo ' + D[k][0] + '...', 'ok'); abrir(k); } else linha('Não encontrei. Digite projetos para ver os nomes.', 'al'); },
     async scan() {
       linha('verificando ' + (location.host || 'esta página') + ' ...', 'fraco');
