@@ -1,0 +1,6 @@
+backup/
+saida/
+xml_nfe/lancadas/
+__pycache__/
+.pytest_cache/
+~$*

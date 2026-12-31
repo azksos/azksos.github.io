@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe><infNFe Id="NFe00000000000000000000000000000000000000000001" versao="4.00">
+<ide><nNF>1</nNF></ide><emit><CNPJ>00000000000000</CNPJ><xNome>Fornecedor Exemplo A</xNome></emit>
+<det nItem="1"><prod><cProd>LUV-CX</cProd><xProd>LUVA NITRILICA CX 100</xProd><uCom>CX</uCom><qCom>3.0000</qCom><vUnCom>90.00</vUnCom></prod></det>
+<det nItem="2"><prod><cProd>OCP-01</cProd><xProd>OCULOS DE PROTECAO</xProd><uCom>UN</uCom><qCom>20.0000</qCom><vUnCom>9.80</vUnCom></prod></det>
+</infNFe></NFe></nfeProc>

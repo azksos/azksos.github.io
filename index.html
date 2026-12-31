@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-msaj6vLqg8H3hD5h45ODdl4NP35v/BuDTpm/v7rgkv4='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-XOLj1YA1qSMlgizbGWXTudNyjsvXBgvNMW1BFd9g1ak='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
 <meta name="description" content="Portfólio de Sóstenes Gomes: análise de dados, automações, sistemas web e segurança, com Python, JavaScript, PHP, Excel e VBS.">
@@ -40,7 +40,7 @@ button:hover{background:#fff;color:var(--e)}button.im{display:block;width:100%;p
 <header class="lado" id="inicio">
   <div class="sig"><span></span><img src="img/logo-completa-branca.svg" width="3742" height="1000" alt="Assinatura de Sóstenes Gomes"><i></i></div>
   <h1><b>Sóstenes Gomes.</b> Faço análise de dados, automações e sistemas web com Python, JavaScript, PHP, Excel e VBS.</h1>
-  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#almox">almox</a><a href="#dds">dds-online</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
+  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#almox">almox</a><a href="#automacoes">automacoes</a><a href="#dds">dds-online</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
   <nav class="ct" aria-label="Contatos"><a href="https://wa.me/5599992303317">WhatsApp</a><a href="#contato">E-mail</a><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">LinkedIn</a><a href="https://github.com/azksos">GitHub</a></nav>
 </header>
 
@@ -80,6 +80,13 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <div class="ac"><button data-abrir="almox">Abrir o Almox</button></div>
   <button class="im sai" data-abrir="almox" aria-label="Abrir o Almox"><img src="img/almox.jpg" width="1520" height="950" alt="Painel do Almox"></button>
   <div class="dois"><figure><img src="img/almox-abc.jpg" width="1280" height="860" loading="lazy" alt="Tela da curva ABC"><figcaption>Curva ABC: poucos materiais levam quase todo o dinheiro.</figcaption></figure><figure><img src="img/almox-sap.jpg" width="1280" height="860" loading="lazy" alt="Tela de lançamento no SAP"><figcaption>Planilha e script para lançar no SAP.</figcaption></figure></div>
+</section>
+<section id="automacoes"><h2>Automações</h2>
+  <p class="big">Cinco scripts que tiram o trabalho repetitivo do escritório do almoxarifado, usando só uma planilha do Excel.</p>
+  <p class="mais">Registram entradas e saídas, montam os pedidos de compra, importam a nota fiscal pelo XML, comparam o inventário e fecham o relatório do mês. Na demonstração, importe a nota e veja o estoque mudar.</p>
+  <dl class="ficha"><div><dt>feito com</dt><dd>Python, VBS, Excel</dd></div><div><dt>entrada</dt><dd>planilha de estoque, XML da NF-e</dd></div><div><dt>saída</dt><dd>Excel, rascunho no Outlook</dd></div><div><dt>cuidados</dt><dd>cópia de segurança antes de gravar, nota nunca lançada duas vezes</dd></div></dl>
+  <div class="ac"><button data-abrir="automacoes">Abrir as automações</button><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/automacao-almoxarifado">Código no GitHub</a></div>
+  <button class="im sai" data-abrir="automacoes" aria-label="Abrir as automações"><img src="img/automacoes.jpg" width="1520" height="950" loading="lazy" alt="Relatório mensal e níveis de estoque das automações"></button>
 </section>
 <section id="dds"><div class="tx"><h2>DDS online</h2>
   <p class="big">Ajuda a recolher as assinaturas do Diálogo Diário de Segurança de qualquer lugar, direto pelo celular.</p>
@@ -129,7 +136,7 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
 <dialog id="v" aria-labelledby="vt"><header><h2 id="vt"></h2><button class="t" id="pc" aria-pressed="true">Computador</button><button class="t" id="cel" aria-pressed="false">Celular</button><button id="x">Fechar</button></header><iframe id="f" title="Demonstração"></iframe></dialog>
 <script>
 {
-  const D = { almox: ['Almox', 'almox/index.html'], dds: ['DDS online', 'dds/index.html'], assinar: ['Assinatura do DDS', 'dds/assinar.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
+  const D = { almox: ['Almox', 'almox/index.html'], automacoes: ['Automações', 'automacoes/index.html'], dds: ['DDS online', 'dds/index.html'], assinar: ['Assinatura do DDS', 'dds/assinar.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
   const $ = i => document.getElementById(i), v = $('v'), f = $('f'), calmo = matchMedia('(prefers-reduced-motion: reduce)');
   const tela = cel => { v.classList.toggle('cel', cel); $('cel').setAttribute('aria-pressed', cel); $('pc').setAttribute('aria-pressed', !cel); };
   const abrir = (k, cel) => {
@@ -152,8 +159,8 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   const C = {
     ajuda() { linha('sobre      quem eu sou'); linha('projetos   lista dos projetos'); linha('abrir X    abre um projeto, ex.: abrir almox'); linha('scan       verifica a segurança desta página'); linha('contato    como falar comigo'); linha('limpar     limpa a tela'); },
     sobre() { linha('Sóstenes Gomes. Análise de dados, automação, sistemas web e segurança.'); linha('Python, JavaScript, PHP, Excel e VBS.'); },
-    projetos() { ['almox        controle de almoxarifado', 'dds          assinatura do DDS pelo celular', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
-    abrir(k) { k = (k || '').replace(/^dds.*/, 'dds'); if (Object.hasOwn(D, k)) { linha('abrindo ' + D[k][0] + '...', 'ok'); abrir(k); } else linha('Escolha: almox, dds, stockcheck ou ciberscan.', 'al'); },
+    projetos() { ['almox        controle de almoxarifado', 'automacoes   cinco scripts para o almoxarifado', 'dds          assinatura do DDS pelo celular', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
+    abrir(k) { k = (k || '').replace(/^dds.*/, 'dds'); if (Object.hasOwn(D, k)) { linha('abrindo ' + D[k][0] + '...', 'ok'); abrir(k); } else linha('Escolha: almox, automacoes, dds, stockcheck ou ciberscan.', 'al'); },
     async scan() {
       linha('verificando ' + (location.host || 'esta página') + ' ...', 'fraco');
       const fora = performance.getEntriesByType('resource').filter(r => /^https?:/.test(r.name) && new URL(r.name).host !== location.host).length, ck = document.cookie ? document.cookie.split(';').length : 0;
