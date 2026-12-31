@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-Gj6LOA9WwIBoVbtWj8auxxOpolkd/KJHnLXy+mWdILk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5PAiiM7DjV88iJm63nnoFw9Vhl/nRjtQJUS7LtXrcrs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
 <meta name="description" content="Portfólio de Sóstenes Gomes: análise de dados, automações, sistemas web e segurança, com Python, JavaScript, PHP, Excel e VBS.">
@@ -125,6 +125,7 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <p class="em"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sostensapllo@gmail.com">sostensapllo@gmail.com</a></p>
   <dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5599992303317">(99) 99230-3317</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">sóstenes-gomes</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/azksos">azksos</a></dd></div></dl>
   <small>Nas demonstrações, pessoas, empresas, materiais e valores são inventados, e nada do que você fizer fica gravado.</small>
+  <small>Versão 2.0, de 31/12/2026</small>
 </footer>
 </main>
 </div>
@@ -132,11 +133,17 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
 <dialog id="v" aria-labelledby="vt"><header><h2 id="vt"></h2><button class="t" id="pc" aria-pressed="true">Computador</button><button class="t" id="cel" aria-pressed="false">Celular</button><button id="x">Fechar</button></header><iframe id="f" title="Demonstração"></iframe></dialog>
 <script>
 {
+  /* ao publicar: mude VERSAO, versao.txt e o rodapé. Quem estiver com a página antiga guardada recebe a nova. */
+  const VERSAO = '2.0';
+  fetch('versao.txt', { cache: 'no-store' }).then(r => r.ok ? r.text() : VERSAO).then(x => {
+    x = x.trim(); const u = new URL(location.href);
+    if (x !== VERSAO && /^[\d.]+$/.test(x) && u.searchParams.get('v') !== x) { u.searchParams.set('v', x); location.replace(u); }
+  }).catch(() => {});
   const D = { automacoes: ['Automações', 'automacoes/index.html'], planilhas: ['Juntar planilhas', 'planilhas/index.html'], documentos: ['Documentos em lote', 'documentos/index.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
   const $ = i => document.getElementById(i), v = $('v'), f = $('f'), calmo = matchMedia('(prefers-reduced-motion: reduce)');
   const tela = cel => { v.classList.toggle('cel', cel); $('cel').setAttribute('aria-pressed', cel); $('pc').setAttribute('aria-pressed', !cel); };
   const abrir = (k, cel) => {
-    $('vt').textContent = D[k][0]; f.title = 'Demonstração: ' + D[k][0]; tela(!!cel); f.src = 'demos/' + D[k][1];
+    $('vt').textContent = D[k][0]; f.title = 'Demonstração: ' + D[k][0]; tela(!!cel); f.src = 'demos/' + D[k][1] + '?v=' + VERSAO;
     v.showModal(); document.documentElement.style.overflow = 'hidden';
   };
   document.addEventListener('click', e => { const b = e.target.closest('[data-abrir]'); if (b) abrir(b.dataset.abrir, b.dataset.tela === 'cel'); });
