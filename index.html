@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5PAiiM7DjV88iJm63nnoFw9Vhl/nRjtQJUS7LtXrcrs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-5RqqTDTtXUXBqRIKtbZnvUZ1z1SASPaEQeaN1X4sBzE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sóstenes Gomes, portfólio</title>
 <meta name="description" content="Portfólio de Sóstenes Gomes: análise de dados, automações, sistemas web e segurança, com Python, JavaScript, PHP, Excel e VBS.">
@@ -40,11 +40,12 @@ button:hover{background:#fff;color:var(--e)}button.im{display:block;width:100%;p
 <header class="lado" id="inicio">
   <div class="sig"><span></span><img src="img/logo-completa-branca.svg" width="3742" height="1000" alt="Assinatura de Sóstenes Gomes"><i></i></div>
   <h1><b>Sóstenes Gomes.</b> Faço análise de dados, automações e sistemas web com Python, JavaScript, PHP, Excel e VBS.</h1>
-  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#automacoes">automacoes</a><a href="#planilhas">juntar-planilhas</a><a href="#documentos">documentos-em-lote</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
+  <nav class="ix" aria-label="Projetos"><p>~/portfolio</p><a href="#faco">o-que-eu-faco</a><a href="#suprimentos">suprimentos</a><a href="#automacoes">automacoes</a><a href="#planilhas">juntar-planilhas</a><a href="#documentos">documentos-em-lote</a><a href="#stockcheck">stockcheck</a><a href="#ciberscan">ciberscan</a><a href="#intercompany">sap-intercompany</a></nav>
   <nav class="ct" aria-label="Contatos"><a href="https://wa.me/5599992303317">WhatsApp</a><a href="#contato">E-mail</a><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">LinkedIn</a><a href="https://github.com/azksos">GitHub</a></nav>
 </header>
 
 <style>
+.cinco{margin-top:clamp(26px,3vw,46px);border-bottom:1px solid var(--f)}.cinco>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:10px clamp(18px,2.4vw,40px);align-items:center;padding:20px 0;border-top:1px solid var(--f)}.cinco h3{font:700 clamp(18px,1.5vw,23px)/1.2 var(--mono);letter-spacing:-.04em;margin:0 0 4px}.cinco p{color:var(--t)}.cinco p.n{color:#fff;font-weight:600}@media(max-width:1100px){.cinco>div{grid-template-columns:minmax(0,1fr)}.cinco button{justify-self:start}}
 main section{padding:clamp(38px,4.4vw,74px) var(--m);border-bottom:1px solid var(--f)}
 .abre{display:grid;grid-template-columns:minmax(0,1fr) clamp(190px,21vw,320px);gap:28px clamp(24px,3.4vw,56px);align-items:center}#cad{display:block;width:100%;aspect-ratio:27/30;touch-action:pan-y}
 .term{background:var(--p);border:1px solid var(--f);font:500 16px/1.6 var(--mono);letter-spacing:-.02em;margin-top:26px}
@@ -69,6 +70,20 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <div><dt>Automação</dt><dd>Scripts em Python e VBS que fazem o trabalho repetitivo: preencher documentos, montar planilhas, cruzar informações e lançar dados em sistemas como o SAP.</dd></div>
   <div><dt>Sistemas web</dt><dd>Sites em Python, JavaScript e PHP que substituem papel e planilha solta, funcionam no computador e no celular e geram Excel, Word e PDF.</dd></div>
   <div><dt>Segurança</dt><dd>Login em duas etapas, bloqueio por tentativas, proteção contra envio forjado (CSRF) e registro de auditoria são recursos que uso nos meus sistemas.</dd></div></dl>
+</section>
+<section id="suprimentos"><h2>Análises de suprimentos</h2>
+  <p class="big">Cinco análises que transformam o histórico de consumo e de compras em decisão: o que comprar, o que parar de comprar e com quem negociar.</p>
+  <p class="mais">Cada uma parte de uma planilha do Excel e gera um relatório com as premissas à mostra. Os números abaixo são do exemplo, com dados fictícios.</p>
+  <div class="cinco">
+    <div><div><h3>Previsão de demanda</h3><p>Quanto vamos consumir no mês que vem?</p></div><p class="n">erro caiu de 20% para 18%</p><button data-abrir="previsao" aria-label="Abrir Previsão de demanda">Abrir</button></div>
+    <div><div><h3>Ponto de pedido</h3><p>Quando comprar, e quanto, para não faltar?</p></div><p class="n">7 de 12 itens com mínimo baixo demais</p><button data-abrir="ponto" aria-label="Abrir Ponto de pedido">Abrir</button></div>
+    <div><div><h3>Capital parado</h3><p>Quanto dinheiro está preso no estoque?</p></div><p class="n">R$ 15.101, ou 27% do valor em estoque</p><button data-abrir="excesso" aria-label="Abrir Capital parado">Abrir</button></div>
+    <div><div><h3>Avaliação de fornecedores</h3><p>Quem entrega no prazo e completo?</p></div><p class="n">Fornecedor C só cumpre 47% dos pedidos</p><button data-abrir="fornecedores" aria-label="Abrir Avaliação de fornecedores">Abrir</button></div>
+    <div><div><h3>Economia em compras</h3><p>Onde vale negociar primeiro?</p></div><p class="n">R$ 6.064 por ano para negociar</p><button data-abrir="economia" aria-label="Abrir Economia em compras">Abrir</button></div>
+  </div>
+  <dl class="ficha"><div><dt>feito com</dt><dd>Python, Excel, estatística</dd></div><div><dt>entrada</dt><dd>itens, consumo mensal e pedidos de compra</dd></div><div><dt>saída</dt><dd>cinco relatórios em Excel</dd></div></dl>
+  <div class="ac"><a href="https://github.com/azksos/azksos.github.io/tree/main/projetos/analises-de-suprimentos">Código no GitHub</a></div>
+  <button class="im sai" data-abrir="previsao" aria-label="Abrir as análises de suprimentos"><img src="img/suprimentos.jpg" width="1520" height="950" loading="lazy" alt="Gráfico de consumo real e previsto por mês"></button>
 </section>
 <section id="automacoes"><h2>Automações</h2>
   <p class="big">Cinco scripts que tiram o trabalho repetitivo do escritório do almoxarifado, usando só uma planilha do Excel.</p>
@@ -125,7 +140,7 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   <p class="em"><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sostensapllo@gmail.com">sostensapllo@gmail.com</a></p>
   <dl><div><dt>WhatsApp</dt><dd><a href="https://wa.me/5599992303317">(99) 99230-3317</a></dd></div><div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/s%C3%B3stenes-gomes">sóstenes-gomes</a></dd></div><div><dt>GitHub</dt><dd><a href="https://github.com/azksos">azksos</a></dd></div></dl>
   <small>Nas demonstrações, pessoas, empresas, materiais e valores são inventados, e nada do que você fizer fica gravado.</small>
-  <small>Versão 2.0, de 31/12/2026</small>
+  <small>Versão 2.1, de 31/12/2026</small>
 </footer>
 </main>
 </div>
@@ -134,16 +149,16 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
 <script>
 {
   /* ao publicar: mude VERSAO, versao.txt e o rodapé. Quem estiver com a página antiga guardada recebe a nova. */
-  const VERSAO = '2.0';
+  const VERSAO = '2.1';
   fetch('versao.txt', { cache: 'no-store' }).then(r => r.ok ? r.text() : VERSAO).then(x => {
     x = x.trim(); const u = new URL(location.href);
     if (x !== VERSAO && /^[\d.]+$/.test(x) && u.searchParams.get('v') !== x) { u.searchParams.set('v', x); location.replace(u); }
   }).catch(() => {});
-  const D = { automacoes: ['Automações', 'automacoes/index.html'], planilhas: ['Juntar planilhas', 'planilhas/index.html'], documentos: ['Documentos em lote', 'documentos/index.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
+  const D = { previsao: ['Previsão de demanda', 'suprimentos/index.html', 'previsao'], ponto: ['Ponto de pedido', 'suprimentos/index.html', 'ponto'], excesso: ['Capital parado', 'suprimentos/index.html', 'excesso'], fornecedores: ['Avaliação de fornecedores', 'suprimentos/index.html', 'fornecedores'], economia: ['Economia em compras', 'suprimentos/index.html', 'economia'], automacoes: ['Automações', 'automacoes/index.html'], planilhas: ['Juntar planilhas', 'planilhas/index.html'], documentos: ['Documentos em lote', 'documentos/index.html'], stockcheck: ['StockCheck', 'stockcheck/index.html'], ciberscan: ['CiberScan', 'ciberscan/index.html'] };
   const $ = i => document.getElementById(i), v = $('v'), f = $('f'), calmo = matchMedia('(prefers-reduced-motion: reduce)');
   const tela = cel => { v.classList.toggle('cel', cel); $('cel').setAttribute('aria-pressed', cel); $('pc').setAttribute('aria-pressed', !cel); };
   const abrir = (k, cel) => {
-    $('vt').textContent = D[k][0]; f.title = 'Demonstração: ' + D[k][0]; tela(!!cel); f.src = 'demos/' + D[k][1] + '?v=' + VERSAO;
+    $('vt').textContent = D[k][0]; f.title = 'Demonstração: ' + D[k][0]; tela(!!cel); f.src = 'demos/' + D[k][1] + '?v=' + VERSAO + (D[k][2] ? '#' + D[k][2] : '');
     v.showModal(); document.documentElement.style.overflow = 'hidden';
   };
   document.addEventListener('click', e => { const b = e.target.closest('[data-abrir]'); if (b) abrir(b.dataset.abrir, b.dataset.tela === 'cel'); });
@@ -162,8 +177,8 @@ button.sai{margin:clamp(30px,3.4vw,54px) calc(var(--m)*-1) 0 0;width:calc(100% +
   const C = {
     ajuda() { linha('sobre      quem eu sou'); linha('projetos   lista dos projetos'); linha('abrir X    abre um projeto, ex.: abrir planilhas'); linha('scan       verifica a segurança desta página'); linha('contato    como falar comigo'); linha('limpar     limpa a tela'); },
     sobre() { linha('Sóstenes Gomes. Análise de dados, automação, sistemas web e segurança.'); linha('Python, JavaScript, PHP, Excel e VBS.'); },
-    projetos() { ['automacoes   cinco scripts para o almoxarifado', 'planilhas    junta planilhas de formatos diferentes', 'documentos   documentos do Word em lote', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
-    abrir(k) { k = k || ''; if (Object.hasOwn(D, k)) { linha('abrindo ' + D[k][0] + '...', 'ok'); abrir(k); } else linha('Escolha: automacoes, planilhas, documentos, stockcheck ou ciberscan.', 'al'); },
+    projetos() { ['previsao     previsão de demanda', 'ponto        ponto de pedido', 'excesso      capital parado', 'fornecedores avaliação de fornecedores', 'economia     economia em compras', 'automacoes   cinco scripts para o almoxarifado', 'planilhas    junta planilhas de formatos diferentes', 'documentos   documentos do Word em lote', 'stockcheck   conferência de inventário', 'ciberscan    scanner de portas'].forEach(t => linha(t)); linha('Digite "abrir" e o nome.', 'fraco'); },
+    abrir(k) { k = k || ''; if (Object.hasOwn(D, k)) { linha('abrindo ' + D[k][0] + '...', 'ok'); abrir(k); } else linha('Não encontrei. Digite projetos para ver os nomes.', 'al'); },
     async scan() {
       linha('verificando ' + (location.host || 'esta página') + ' ...', 'fraco');
       const fora = performance.getEntriesByType('resource').filter(r => /^https?:/.test(r.name) && new URL(r.name).host !== location.host).length, ck = document.cookie ? document.cookie.split(';').length : 0;
