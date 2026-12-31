@@ -7,5 +7,7 @@ Site: https://azksos.github.io
 ## Código neste repositório
 
 - [Automação de almoxarifado](projetos/automacao-almoxarifado): cinco automações em Python, VBS e Excel.
+- [Juntar planilhas](projetos/juntar-planilhas): consolida planilhas de formatos diferentes e lista os problemas.
+- [Documentos em lote](projetos/documentos-em-lote): um documento do Word por linha do Excel.
 
 As demonstrações usam pessoas, empresas, materiais e valores fictícios.

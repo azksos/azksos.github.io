@@ -1,0 +1,9 @@
+{
+  "colunas": {
+    "Data": {"tipo": "data", "nomes": ["Dt. emissão", "Data emissão", "Emissão"]},
+    "Nota": {"tipo": "texto", "nomes": ["NF", "Nº nota", "Número da nota"]},
+    "Fornecedor": {"tipo": "texto", "nomes": ["Razão social", "Empresa"]},
+    "Valor": {"tipo": "valor", "nomes": ["Valor total", "Vlr. total", "Total (R$)"]}
+  },
+  "identifica_duplicado": ["Nota", "Fornecedor"]
+}
